@@ -151,6 +151,7 @@ SUBDECK_TAG_DEFAULTS: dict[str, list[str]] = {
     "A2 U3 - Describing People": ["aula2::unidad_3", "skill::vocabulary", "priority::core"],
     "A2 U3 - Relationships (Caer, Llevarse)": ["aula2::unidad_3", "skill::phrases", "priority::core"],
     "A2 U3 - Identifying People (Ese, Aquel, El que)": ["aula2::unidad_3", "skill::grammar", "priority::core"],
+    "A2 U3 - Parecer vs Parecerse": ["aula2::unidad_3", "skill::grammar", "priority::core"],
 }
 
 
