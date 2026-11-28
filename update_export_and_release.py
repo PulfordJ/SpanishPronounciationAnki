@@ -16,7 +16,19 @@ import create_spanish_decks_via_ankiconnect
 ANKI_EXPORT_URL = "http://localhost:8765"  # AnkiConnect URL
 DECK_NAME = "Spanish Pronunciation Trainer"
 GITHUB_REPO = "PulfordJ/SpanishPronounciationAnki"  # Update this
-GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")  # Set this environment variable
+
+
+def _gh_token() -> Optional[str]:
+    """The GitHub CLI's stored login token (after `gh auth login`), if gh is installed."""
+    try:
+        out = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return out.stdout.strip() or None
+
+
+# Set GITHUB_TOKEN, or log in once with `gh auth login` and the gh token is used.
+GITHUB_TOKEN = os.getenv("GITHUB_TOKEN") or _gh_token()
 
 
 def invoke_ankiconnect(action: str, **params) -> Dict[str, Any]:
@@ -126,7 +138,7 @@ def create_github_release(apkg_file_path: str, version: str, deck_stats: Dict[st
         # Prepare release data
         release_data = {
             "tag_name": version,
-            "name": f"Spanish Pronunciation Trainer v{version}",
+            "name": f"Spanish Pronunciation Trainer {version}",  # version already starts with "v"
             "body": generate_release_notes(deck_stats),
             "draft": False,
             "prerelease": False
