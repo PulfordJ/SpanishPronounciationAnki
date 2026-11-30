@@ -3142,7 +3142,7 @@ decks = {
         ("97 euros", "noventa y siete euros"),
         ("my partner/couple", "mi pareja"),
         ("black patterned t-shirt", "la camiseta negra estampada"),
-        ("brown short-sleeved t-shirt", "la camiseta de manga corta marrón"),
+        ("brown short-sleeved t-shirt", "la camiseta marrón de manga corta"),
         ("black and white striped shirt, little used", "la camisa blanca y negra de rayas, poco usada"),
         ("new", "nuevo / nueva"),
         ("size", "talla"),
@@ -3153,8 +3153,8 @@ decks = {
         ("100%", "100%"),
         ("simple", "sencilla"),
         ("it's new", "está nueva"),
-        ("gray t-shirt size S short sleeve with elastic", "la camiseta gris talla S manga corta con elástico"),
-        ("gray t-shirt size S short sleeve and it's tight 20 euros", "la camiseta gris talla S manga corta y es ajustada 20 euros"),
+        ("the grey short-sleeved t-shirt", "la camiseta gris de manga corta"),
+        ("The t-shirt is tight-fitting (ser)", "La camiseta es ajustada"),
         ("they are in a bad mood", "están malhumorados"),
         ("they are grumpy", "son gruñones"),
         ("underwear", "ropa interior"),
@@ -3172,6 +3172,8 @@ decks = {
         ("hat", "sombrero"),
         ("briefcase", "maletín"),
         ("branded bag", "bolso de marca"),
+        ("the t-shirt with elastic", "la camiseta con elástico"),
+        ("This t-shirt is a size S", "Esta camiseta es de la talla S"),
     ],
 
     "Colors": [

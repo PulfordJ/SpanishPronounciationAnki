@@ -420,6 +420,9 @@ RENAMED_FRONTS = {
     "you all were": "you all were (estar)",
     "they/you all were": "they/you all were (estar)",
     "I was (preterite)": "I was (estar, preterite)",
+    # Split clothing-tag style cards into small, natural chunks (rest added as new cards).
+    "gray t-shirt size S short sleeve with elastic": "the grey short-sleeved t-shirt",
+    "gray t-shirt size S short sleeve and it's tight 20 euros": "The t-shirt is tight-fitting (ser)",
 }
 
 RETIRED_FRONTS = {
