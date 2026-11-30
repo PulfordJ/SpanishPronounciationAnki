@@ -290,7 +290,7 @@ RENAMED_FRONTS = {
     "seiscientos ochenta y dos gorros": "682 hats",
     "setecientos": "700",
     "setecientos treinta y tres bolsos": "733 handbags",
-    "she wears a blue sweater and a green skirt and a beige bag and a green accessory and gray boots": "she wears a blue sweater and a green skirt and a beige bag and a green necklace and gray boots",
+    "she wears a blue sweater and a green skirt and a beige bag and a green accessory and gray boots": "She wears a blue sweater, a green skirt, a beige bag, a green necklace and gray boots",
     "siempre uso tarjeta de crédito": "I always use a credit card",
     "Sí, tenemos los mismos en marrón": "Yes, we have the same ones in brown",
     "tal vez": "maybe",
@@ -423,6 +423,18 @@ RENAMED_FRONTS = {
     # Split clothing-tag style cards into small, natural chunks (rest added as new cards).
     "gray t-shirt size S short sleeve with elastic": "the grey short-sleeved t-shirt",
     "gray t-shirt size S short sleeve and it's tight 20 euros": "The t-shirt is tight-fitting (ser)",
+    # Long clothing cards kept long, with corrected / natural Spanish (commas, one final "y").
+    "The coat is yellow and long and with pockets": "The coat is yellow, long and has pockets",
+    "The t-shirt is orange has no pockets and short-sleeved": "The t-shirt is orange, has no pockets and is short-sleeved",
+    "collar/necklace": "a necklace",
+    "she wears a blue sweater and a green skirt and a beige bag and a green necklace and gray boots": "She wears a blue sweater, a green skirt, a beige bag, a green necklace and gray boots",
+    "he wears a jacket and gray pants and brown shoes and a black or white scarf": "He wears a jacket, gray pants, brown shoes and a black or white scarf",
+    "she wears a short dress and sunglasses and a brown bag and blue sandals": "She wears a short dress, sunglasses, a brown bag and blue sandals",
+    "she wears a black shirt and shorts and a collar and also sunglasses and a black bag and casual shoes": "She wears a black shirt, shorts, a necklace, sunglasses, a black bag and casual shoes",
+    "she wears a striped dress and a brown hat and a black bag and sunglasses and sandals": "She wears a striped dress, a brown hat, a black bag, sunglasses and sandals",
+    "she wears a yellow sweater and purple pants and blue shoes and a yellow bag": "She wears a yellow sweater, purple pants, blue shoes and a yellow bag",
+    "she wears a long green coat and blue pants and a branded bag and a pink shirt": "She wears a long green coat, blue pants, a branded bag and a pink t-shirt",
+    "he wears a white shirt and beige pants and sunglasses and a brown briefcase and white shoes": "He wears a white shirt, beige pants, sunglasses, a brown briefcase and white shoes",
 }
 
 RETIRED_FRONTS = {
